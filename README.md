@@ -2,7 +2,7 @@
 
 Galería visual de inspiración con tarjetas de ocho municipios y parajes de la Región de Murcia. Práctica obligatoria de CSS3.
 
-🔗 **Demo:** https://TU-USUARIO.github.io/murciagram/ _(sustituir tras el despliegue)_
+🔗 **Demo:** https://76modzz.github.io/murciagram/
 
 ## Qué incluye
 - HTML5 semántico: `header`, `nav`, `main`, `aside`, `footer` (sin `div` genéricos).
